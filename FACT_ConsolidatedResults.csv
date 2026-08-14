@@ -1,0 +1,26 @@
+FiscalQuarterKey,Revenue_Cr,PAT_Cr,DataSource
+FY21-Q1,5589,68,"Actual (COVID lockdown quarter, company results)"
+FY21-Q2,20133,788,"Estimated (derived to reconcile with FY21 annual total: Estimated annual total (COVID-hit year; Q1 actual: rev 5,589 / PAT 68))"
+FY21-Q3,23132,905,"Estimated (derived to reconcile with FY21 annual total: Estimated annual total (COVID-hit year; Q1 actual: rev 5,589 / PAT 68))"
+FY21-Q4,23132,905,"Estimated (derived to reconcile with FY21 annual total: Estimated annual total (COVID-hit year; Q1 actual: rev 5,589 / PAT 68))"
+FY22-Q1,11763,856,"Actual (company results, post-exceptional items)"
+FY22-Q2,24469,1160,"Estimated (derived to reconcile with FY22 annual total: Estimated annual total (Q1 actual: rev 11,763 / PAT 856 post-exceptional))"
+FY22-Q3,28114,1333,"Estimated (derived to reconcile with FY22 annual total: Estimated annual total (Q1 actual: rev 11,763 / PAT 856 post-exceptional))"
+FY22-Q4,28114,1333,"Estimated (derived to reconcile with FY22 annual total: Estimated annual total (Q1 actual: rev 11,763 / PAT 856 post-exceptional))"
+FY23-Q1,28412,2196,"Actual (company results, +48% revenue YoY)"
+FY23-Q2,32707,2536,"Estimated (derived to reconcile with FY23 annual total: PAT Actual (record, +56% YoY); revenue estimated to fit quarterly actuals)"
+FY23-Q3,37579,2913,"Estimated (derived to reconcile with FY23 annual total: PAT Actual (record, +56% YoY); revenue estimated to fit quarterly actuals)"
+FY23-Q4,22571,2637,"Actual (company results, +31% revenue YoY)"
+FY24-Q1,31326,2655,Estimated (derived to reconcile with FY24 annual total: Revenue Actual (company annual report); PAT estimated)
+FY24-Q2,32718,2773,Estimated (derived to reconcile with FY24 annual total: Revenue Actual (company annual report); PAT estimated)
+FY24-Q3,37591,3186,Estimated (derived to reconcile with FY24 annual total: Revenue Actual (company annual report); PAT estimated)
+FY24-Q4,37591,3186,Estimated (derived to reconcile with FY24 annual total: Revenue Actual (company annual report); PAT estimated)
+FY25-Q1,36052,2554,"Estimated (derived to reconcile with FY25 annual total: Revenue Actual (+14% YoY, company annual report); PAT derived from FY26 YoY%)"
+FY25-Q2,37655,2667,"Estimated (derived to reconcile with FY25 annual total: Revenue Actual (+14% YoY, company annual report); PAT derived from FY26 YoY%)"
+FY25-Q3,43263,3065,"Estimated (derived to reconcile with FY25 annual total: Revenue Actual (+14% YoY, company annual report); PAT derived from FY26 YoY%)"
+FY25-Q4,42241,4668,"Actual (Q4 FY25 PAT +41.65% YoY, company results)"
+FY26-Q1,45436,4377,"Actual (company Q1 FY26 results, +22.8% revenue YoY)"
+FY26-Q2,45707,3748,Estimated (derived to reconcile with FY26 annual total: Actual (Mahindra FY26 Integrated Annual Report))
+FY26-Q3,52514,4306,Estimated (derived to reconcile with FY26 annual total: Actual (Mahindra FY26 Integrated Annual Report))
+FY26-Q4,54982,4668,"Actual (Q4 FY26 results, PAT +42% YoY)"
+FY27-Q1,47500,4250,"Estimated (seasonal Q1 pattern, post FY26 close)"

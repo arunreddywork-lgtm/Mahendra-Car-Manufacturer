@@ -1,0 +1,9 @@
+ProductID,ProductName,SegmentID,ProductCategory
+P01,"SUV / UV (Scorpio, XUV700, Thar, BE 6, XEV 9e)",SEG01,Passenger Vehicle
+P02,"LCV under 3.5T (Bolero Pik-up, Jeeto)",SEG01,Commercial Vehicle
+P03,Trucks & Buses (>3.5T incl. SML Mahindra),SEG01,Commercial Vehicle
+P04,Electric 3-Wheeler,SEG01,Electric Mobility
+P05,Tractors (Mahindra & Swaraj brands),SEG02,Farm Machinery
+P06,Farm Implements & Machinery,SEG02,Farm Machinery
+P07,Mahindra Finance (NBFC/AUM),SEG03,Financial Services
+P08,Tech Mahindra (IT Services stake),SEG03,IT Services
